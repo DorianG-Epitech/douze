@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3ecdf;
+  --paper-2: #e7decd;
+  --ink: #1c1612;
+  --ink-soft: #4e453c;
+  --line: #d9cebb;
+  --terracotta: #c24d2c;
+  --terracotta-deep: #8d3118;
+  --pine: #1f6a4a;
+  --night: #12161c;
+  --night-2: #1b212b;
+  --night-3: #262e3b;
+  --foam: #f6f1e7;
+  --muted: #b7ad9f;
+  --danger: #e07a6a;
+  --ok: #8dcea8;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-terracotta: var(--terracotta);
+  --color-terracotta-deep: var(--terracotta-deep);
+  --color-pine: var(--pine);
+  --color-night: var(--night);
+  --color-night-2: var(--night-2);
+  --color-night-3: var(--night-3);
+  --color-foam: var(--foam);
+  --color-muted: var(--muted);
+  --color-danger: var(--danger);
+  --color-ok: var(--ok);
+  --font-sans: "Avenir Next", "Segoe UI", sans-serif;
+  --font-serif: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 420px at 0% -10%, rgb(194 77 44 / 0.12), transparent 55%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #e7b5a6;
+}
+
+.night-app {
+  min-height: 100dvh;
+  background:
+    radial-gradient(800px 360px at 100% -10%, rgb(194 77 44 / 0.18), transparent 50%),
+    var(--night);
+  color: var(--foam);
+}
